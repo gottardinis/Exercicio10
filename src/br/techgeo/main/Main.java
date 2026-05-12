@@ -1,0 +1,24 @@
+package br.techgeo.main;
+
+import br.techgeo.figura.Cilindro;
+import br.techgeo.figura.Circulo;
+import br.techgeo.figura.Figura;
+import br.techgeo.ponto.Ponto;
+
+import java.util.ArrayList;
+
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<Figura> lista = new ArrayList<>();
+
+        lista.add(new Circulo(new Ponto(1,1), 3));
+        lista.add(new Circulo(new Ponto(2,4), 5));
+        lista.add(new Cilindro(3,5, new Ponto(2,2)));
+        lista.add(new Cilindro(4,6, new Ponto(3,3)));
+
+        for (Figura figura : lista){
+            System.out.println(figura);
+        }
+    }
+
+}
