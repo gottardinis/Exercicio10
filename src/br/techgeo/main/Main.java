@@ -18,6 +18,7 @@ public class Main {
 
         for (Figura figura : lista){
             System.out.println(figura);
+            System.out.println("Area = " + figura.calcularArea());
         }
     }
 
